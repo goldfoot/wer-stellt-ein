@@ -1,0 +1,718 @@
+{
+ "week": "2026-W50",
+ "dataDate": "2026-12-07",
+ "source": "wer-stellt-ein.de / DACH Jobs API index (public career sites)",
+ "notes": "medianAnnualSalaryEUR: median midpoint of published EUR ranges (monthly x12), excluding Ausbildung/Werkstudent/Praktikum; only where >= 20 postings publish one. Pay may include part-time roles. Index covers employers using supported ATS, not the whole market.",
+ "totals": {
+  "jobs": 44862,
+  "employers": 4445,
+  "techJobs": 5289,
+  "techPct": 11.8,
+  "postedLast7Days": 10127,
+  "firstSeenLast7Days": 8224,
+  "remotePct": 2.4,
+  "hybridPct": 3.1,
+  "salaryPct": 10.2,
+  "aiTitleJobs": 476,
+  "ausbildung": 5186,
+  "werkstudentPraktikum": 2448
+ },
+ "countries": {
+  "Deutschland": 42787,
+  "Österreich": 1234,
+  "Schweiz": 851
+ },
+ "categories": [
+  {
+   "category": "Operations & Sonstiges",
+   "slug": "operations",
+   "jobs": 14416,
+   "medianAnnualSalaryEUR": 50000.0,
+   "salarySampleSize": 502,
+   "remotePct": 2.5,
+   "salaryPct": 9.7,
+   "seniorPct": 7.0
+  },
+  {
+   "category": "Gesundheit & Pflege",
+   "slug": "healthcare",
+   "jobs": 7671,
+   "medianAnnualSalaryEUR": 48900.0,
+   "salarySampleSize": 970,
+   "remotePct": 0.2,
+   "salaryPct": 16.2,
+   "seniorPct": 4.8
+  },
+  {
+   "category": "Handwerk & Technik",
+   "slug": "trades",
+   "jobs": 4793,
+   "medianAnnualSalaryEUR": 43800.0,
+   "salarySampleSize": 203,
+   "remotePct": 0.5,
+   "salaryPct": 10.1,
+   "seniorPct": 0.3
+  },
+  {
+   "category": "Handel & Verkauf",
+   "slug": "retail",
+   "jobs": 2842,
+   "medianAnnualSalaryEUR": 49800.0,
+   "salarySampleSize": 32,
+   "remotePct": 0.3,
+   "salaryPct": 10.0,
+   "seniorPct": 0.7
+  },
+  {
+   "category": "Sales & Business Development",
+   "slug": "sales",
+   "jobs": 2003,
+   "medianAnnualSalaryEUR": 60000.0,
+   "salarySampleSize": 84,
+   "remotePct": 9.1,
+   "salaryPct": 5.0,
+   "seniorPct": 11.9
+  },
+  {
+   "category": "Ingenieurwesen & sonstige Technik",
+   "slug": "engineering-other",
+   "jobs": 1766,
+   "medianAnnualSalaryEUR": 56000.0,
+   "salarySampleSize": 98,
+   "remotePct": 3.1,
+   "salaryPct": 8.9,
+   "seniorPct": 9.1
+  },
+  {
+   "category": "Logistik, Lager & Fahrer",
+   "slug": "logistics",
+   "jobs": 1759,
+   "medianAnnualSalaryEUR": 39600.0,
+   "salarySampleSize": 49,
+   "remotePct": 0.3,
+   "salaryPct": 10.0,
+   "seniorPct": 1.1
+  },
+  {
+   "category": "Finanzen & Recht",
+   "slug": "finance-legal",
+   "jobs": 1756,
+   "medianAnnualSalaryEUR": 72500.0,
+   "salarySampleSize": 111,
+   "remotePct": 2.9,
+   "salaryPct": 7.1,
+   "seniorPct": 14.0
+  },
+  {
+   "category": "Gastronomie & Hotellerie",
+   "slug": "hospitality",
+   "jobs": 1138,
+   "medianAnnualSalaryEUR": 31200.0,
+   "salarySampleSize": 66,
+   "remotePct": 0.2,
+   "salaryPct": 10.4,
+   "seniorPct": 3.1
+  },
+  {
+   "category": "Bildung & Soziales",
+   "slug": "education-social",
+   "jobs": 945,
+   "medianAnnualSalaryEUR": 49500.0,
+   "salarySampleSize": 167,
+   "remotePct": 0.6,
+   "salaryPct": 22.9,
+   "seniorPct": 2.8
+  },
+  {
+   "category": "Customer Success & Support",
+   "slug": "customer",
+   "jobs": 924,
+   "medianAnnualSalaryEUR": 45600.0,
+   "salarySampleSize": 36,
+   "remotePct": 4.8,
+   "salaryPct": 4.8,
+   "seniorPct": 6.0
+  },
+  {
+   "category": "Marketing & Growth",
+   "slug": "marketing",
+   "jobs": 849,
+   "medianAnnualSalaryEUR": 51600.0,
+   "salarySampleSize": 43,
+   "remotePct": 4.1,
+   "salaryPct": 5.7,
+   "seniorPct": 15.5
+  },
+  {
+   "category": "Data, KI & Machine Learning",
+   "slug": "data-ai",
+   "jobs": 786,
+   "medianAnnualSalaryEUR": 60000.0,
+   "salarySampleSize": 31,
+   "remotePct": 8.5,
+   "salaryPct": 4.6,
+   "seniorPct": 29.8
+  },
+  {
+   "category": "Hardware & Embedded",
+   "slug": "hardware-embedded",
+   "jobs": 709,
+   "medianAnnualSalaryEUR": null,
+   "salarySampleSize": 12,
+   "remotePct": 0.1,
+   "salaryPct": 2.4,
+   "seniorPct": 7.2
+  },
+  {
+   "category": "Backend & Fullstack",
+   "slug": "backend-fullstack",
+   "jobs": 501,
+   "medianAnnualSalaryEUR": 65000.0,
+   "salarySampleSize": 21,
+   "remotePct": 13.4,
+   "salaryPct": 5.4,
+   "seniorPct": 40.5
+  },
+  {
+   "category": "HR & Recruiting",
+   "slug": "people",
+   "jobs": 477,
+   "medianAnnualSalaryEUR": 46800.0,
+   "salarySampleSize": 37,
+   "remotePct": 1.9,
+   "salaryPct": 9.6,
+   "seniorPct": 15.5
+  },
+  {
+   "category": "DevOps, SRE & Platform",
+   "slug": "devops-sre-platform",
+   "jobs": 308,
+   "medianAnnualSalaryEUR": null,
+   "salarySampleSize": 10,
+   "remotePct": 10.7,
+   "salaryPct": 3.6,
+   "seniorPct": 37.3
+  },
+  {
+   "category": "IT & Support",
+   "slug": "it-support",
+   "jobs": 248,
+   "medianAnnualSalaryEUR": null,
+   "salarySampleSize": 8,
+   "remotePct": 2.4,
+   "salaryPct": 4.4,
+   "seniorPct": 9.7
+  },
+  {
+   "category": "UX/UI Design",
+   "slug": "design",
+   "jobs": 235,
+   "medianAnnualSalaryEUR": null,
+   "salarySampleSize": 16,
+   "remotePct": 6.0,
+   "salaryPct": 7.2,
+   "seniorPct": 21.7
+  },
+  {
+   "category": "IT-Security",
+   "slug": "security",
+   "jobs": 219,
+   "medianAnnualSalaryEUR": null,
+   "salarySampleSize": 8,
+   "remotePct": 7.8,
+   "salaryPct": 4.1,
+   "seniorPct": 44.3
+  },
+  {
+   "category": "Produktmanagement",
+   "slug": "product",
+   "jobs": 175,
+   "medianAnnualSalaryEUR": null,
+   "salarySampleSize": 10,
+   "remotePct": 13.7,
+   "salaryPct": 8.6,
+   "seniorPct": 38.9
+  },
+  {
+   "category": "Mobile (iOS/Android)",
+   "slug": "mobile",
+   "jobs": 149,
+   "medianAnnualSalaryEUR": null,
+   "salarySampleSize": 1,
+   "remotePct": 7.4,
+   "salaryPct": 1.3,
+   "seniorPct": 10.1
+  },
+  {
+   "category": "QA & Testing",
+   "slug": "qa-testing",
+   "jobs": 115,
+   "medianAnnualSalaryEUR": null,
+   "salarySampleSize": 6,
+   "remotePct": 5.2,
+   "salaryPct": 5.2,
+   "seniorPct": 17.4
+  },
+  {
+   "category": "Engineering Management",
+   "slug": "engineering-management",
+   "jobs": 40,
+   "medianAnnualSalaryEUR": null,
+   "salarySampleSize": 2,
+   "remotePct": 15.0,
+   "salaryPct": 7.5,
+   "seniorPct": 45.0
+  },
+  {
+   "category": "Frontend",
+   "slug": "frontend",
+   "jobs": 38,
+   "medianAnnualSalaryEUR": null,
+   "salarySampleSize": 3,
+   "remotePct": 18.4,
+   "salaryPct": 13.2,
+   "seniorPct": 47.4
+  }
+ ],
+ "topCities": [
+  {
+   "city": "Berlin",
+   "jobs": 3919
+  },
+  {
+   "city": "München",
+   "jobs": 2760
+  },
+  {
+   "city": "Hamburg",
+   "jobs": 2176
+  },
+  {
+   "city": "Frankfurt am Main",
+   "jobs": 1142
+  },
+  {
+   "city": "Köln",
+   "jobs": 894
+  },
+  {
+   "city": "Stuttgart",
+   "jobs": 876
+  },
+  {
+   "city": "Düsseldorf",
+   "jobs": 856
+  },
+  {
+   "city": "Bremen",
+   "jobs": 686
+  },
+  {
+   "city": "Augsburg",
+   "jobs": 565
+  },
+  {
+   "city": "Leipzig",
+   "jobs": 561
+  },
+  {
+   "city": "Dortmund",
+   "jobs": 493
+  },
+  {
+   "city": "Hannover",
+   "jobs": 457
+  },
+  {
+   "city": "Nürnberg",
+   "jobs": 412
+  },
+  {
+   "city": "Dresden",
+   "jobs": 403
+  },
+  {
+   "city": "Essen",
+   "jobs": 400
+  }
+ ],
+ "cityTopCategories": {
+  "Berlin": [
+   {
+    "category": "Operations & Sonstiges",
+    "jobs": 1260
+   },
+   {
+    "category": "Gesundheit & Pflege",
+    "jobs": 555
+   },
+   {
+    "category": "Sales & Business Development",
+    "jobs": 313
+   }
+  ],
+  "München": [
+   {
+    "category": "Operations & Sonstiges",
+    "jobs": 922
+   },
+   {
+    "category": "Sales & Business Development",
+    "jobs": 246
+   },
+   {
+    "category": "Finanzen & Recht",
+    "jobs": 227
+   }
+  ],
+  "Hamburg": [
+   {
+    "category": "Operations & Sonstiges",
+    "jobs": 811
+   },
+   {
+    "category": "Gesundheit & Pflege",
+    "jobs": 209
+   },
+   {
+    "category": "Sales & Business Development",
+    "jobs": 161
+   }
+  ],
+  "Frankfurt am Main": [
+   {
+    "category": "Operations & Sonstiges",
+    "jobs": 405
+   },
+   {
+    "category": "Gesundheit & Pflege",
+    "jobs": 203
+   },
+   {
+    "category": "Handwerk & Technik",
+    "jobs": 68
+   }
+  ],
+  "Köln": [
+   {
+    "category": "Operations & Sonstiges",
+    "jobs": 273
+   },
+   {
+    "category": "Gesundheit & Pflege",
+    "jobs": 119
+   },
+   {
+    "category": "Handwerk & Technik",
+    "jobs": 85
+   }
+  ],
+  "Stuttgart": [
+   {
+    "category": "Operations & Sonstiges",
+    "jobs": 354
+   },
+   {
+    "category": "Finanzen & Recht",
+    "jobs": 75
+   },
+   {
+    "category": "Handwerk & Technik",
+    "jobs": 72
+   }
+  ],
+  "Düsseldorf": [
+   {
+    "category": "Operations & Sonstiges",
+    "jobs": 321
+   },
+   {
+    "category": "Gesundheit & Pflege",
+    "jobs": 132
+   },
+   {
+    "category": "Handwerk & Technik",
+    "jobs": 64
+   }
+  ],
+  "Bremen": [
+   {
+    "category": "Operations & Sonstiges",
+    "jobs": 225
+   },
+   {
+    "category": "Gesundheit & Pflege",
+    "jobs": 146
+   },
+   {
+    "category": "Handwerk & Technik",
+    "jobs": 90
+   }
+  ]
+ },
+ "topEmployers": [
+  {
+   "employer": "Bosch Group",
+   "jobs": 854,
+   "topCategory": "Operations & Sonstiges"
+  },
+  {
+   "employer": "Globus Fachmaerkte",
+   "jobs": 497,
+   "topCategory": "Handel & Verkauf"
+  },
+  {
+   "employer": "KIND",
+   "jobs": 495,
+   "topCategory": "Operations & Sonstiges"
+  },
+  {
+   "employer": "SIXT",
+   "jobs": 444,
+   "topCategory": "Operations & Sonstiges"
+  },
+  {
+   "employer": "AllDent Zahnzentrum",
+   "jobs": 338,
+   "topCategory": "Gesundheit & Pflege"
+  },
+  {
+   "employer": "Rud. Otto Meyer Technik",
+   "jobs": 335,
+   "topCategory": "Handwerk & Technik"
+  },
+  {
+   "employer": "SIG Sales Warenverräumung",
+   "jobs": 285,
+   "topCategory": "Operations & Sonstiges"
+  },
+  {
+   "employer": "HIT Frische - Bedientheke",
+   "jobs": 261,
+   "topCategory": "Handel & Verkauf"
+  },
+  {
+   "employer": "ONLY Stores Germany",
+   "jobs": 223,
+   "topCategory": "Handel & Verkauf"
+  },
+  {
+   "employer": "HIT - Markt",
+   "jobs": 220,
+   "topCategory": "Handel & Verkauf"
+  }
+ ],
+ "topTechEmployers": [
+  {
+   "employer": "Bosch Group",
+   "techJobs": 223
+  },
+  {
+   "employer": "Rud. Otto Meyer Technik",
+   "techJobs": 84
+  },
+  {
+   "employer": "Helsing",
+   "techJobs": 72
+  },
+  {
+   "employer": "SpiraTec",
+   "techJobs": 71
+  },
+  {
+   "employer": "ELIN",
+   "techJobs": 57
+  },
+  {
+   "employer": "Scalable",
+   "techJobs": 56
+  },
+  {
+   "employer": "Isar Aerospace",
+   "techJobs": 55
+  },
+  {
+   "employer": "Vössing Ingenieurgesellschaft",
+   "techJobs": 50
+  },
+  {
+   "employer": "Wavestone Germany",
+   "techJobs": 49
+  },
+  {
+   "employer": "HiSolutions",
+   "techJobs": 48
+  }
+ ],
+ "mostNewPostings": [
+  {
+   "employer": "Globus Fachmaerkte",
+   "postedLast7Days": 396
+  },
+  {
+   "employer": "SIXT",
+   "postedLast7Days": 182
+  },
+  {
+   "employer": "Bosch Group",
+   "postedLast7Days": 131
+  },
+  {
+   "employer": "Rud. Otto Meyer Technik",
+   "postedLast7Days": 108
+  },
+  {
+   "employer": "AllDent Zahnzentrum",
+   "postedLast7Days": 98
+  },
+  {
+   "employer": "GRN Gesundheitszentren Rhein-Neckar",
+   "postedLast7Days": 65
+  },
+  {
+   "employer": "Deutsche Windtechnik",
+   "postedLast7Days": 62
+  },
+  {
+   "employer": "WM",
+   "postedLast7Days": 62
+  },
+  {
+   "employer": "ROM Facility Solutions",
+   "postedLast7Days": 61
+  },
+  {
+   "employer": "Christ Juweliere und Uhrmacher seit 1863",
+   "postedLast7Days": 61
+  }
+ ],
+ "seniority": {
+  "mid": 74.5,
+  "junior": 18.2,
+  "senior": 7.4
+ },
+ "ats": {
+  "softgarden": 34100,
+  "Personio": 6131,
+  "SmartRecruiters": 1645,
+  "Recruitee": 1408,
+  "Greenhouse": 825,
+  "Ashby": 619,
+  "Teamtailor": 72,
+  "Lever": 62
+ },
+ "previousWeek": {
+  "week": "2026-W49",
+  "jobsChange": -506,
+  "jobsChangePct": -1.1,
+  "employersChange": 7,
+  "salaryPctChange": 0.1,
+  "remotePctChange": 0.0,
+  "categoryChanges": [
+   {
+    "category": "Gesundheit & Pflege",
+    "change": -103,
+    "changePct": -1.3
+   },
+   {
+    "category": "Handel & Verkauf",
+    "change": -85,
+    "changePct": -2.9
+   },
+   {
+    "category": "Handwerk & Technik",
+    "change": -70,
+    "changePct": -1.4
+   },
+   {
+    "category": "Operations & Sonstiges",
+    "change": -54,
+    "changePct": -0.4
+   },
+   {
+    "category": "Customer Success & Support",
+    "change": -46,
+    "changePct": -4.7
+   },
+   {
+    "category": "Ingenieurwesen & sonstige Technik",
+    "change": -38,
+    "changePct": -2.1
+   },
+   {
+    "category": "Marketing & Growth",
+    "change": -36,
+    "changePct": -4.1
+   },
+   {
+    "category": "Gastronomie & Hotellerie",
+    "change": -23,
+    "changePct": -2.0
+   }
+  ],
+  "cityChanges": [
+   {
+    "city": "Berlin",
+    "change": -102
+   },
+   {
+    "city": "Köln",
+    "change": 43
+   },
+   {
+    "city": "Frankfurt am Main",
+    "change": -35
+   },
+   {
+    "city": "München",
+    "change": -24
+   },
+   {
+    "city": "Stuttgart",
+    "change": 20
+   },
+   {
+    "city": "Hamburg",
+    "change": -15
+   }
+  ],
+  "employerChanges": [
+   {
+    "employer": "Bosch Group",
+    "change": 10
+   },
+   {
+    "employer": "Globus Fachmaerkte",
+    "change": -1
+   },
+   {
+    "employer": "KIND",
+    "change": 0
+   },
+   {
+    "employer": "SIXT",
+    "change": 146
+   },
+   {
+    "employer": "AllDent Zahnzentrum",
+    "change": 0
+   },
+   {
+    "employer": "Rud. Otto Meyer Technik",
+    "change": -1
+   },
+   {
+    "employer": "SIG Sales Warenverräumung",
+    "change": -46
+   },
+   {
+    "employer": "HIT Frische - Bedientheke",
+    "change": -10
+   },
+   {
+    "employer": "ONLY Stores Germany",
+    "change": -12
+   }
+  ]
+ }
+}
